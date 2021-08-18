@@ -10,6 +10,8 @@ Some go even further to specify artificial intelligence as "slim" and "general" 
 
 ### These systems are powerful, but the playing field is slim: They have a tendency to be focused on driving efficiencies. With the right application, slim AI has immense transformational power-- and also it continues to affect just how we work and live on an international scale.
 
+You may also read - [saas accounting](https://www.diigo.com/user/danewiliam84/b/601706299)
+
 ## General (or "strong") AI
 
 General AI is a lot more like what you see in sci-fi movies, where sentient devices replicate human knowledge, thinking tactically, abstractly as well as creatively, with the ability to handle a range of complicated tasks. While machines can do some tasks much better than humans (e.g. data processing), this completely realized vision of basic AI does not yet exist outside the cinema. That's why human-machine partnership is important-- in today's globe, artificial intelligence remains an extension of human abilities, not a substitute.
